@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sql-dialect-converter"
+version = "0.1.0"
+description = "Convert a handful of legacy T-SQL constructs to SQLite or PostgreSQL syntax."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+sql-dialect-converter = "sql_dialect_converter.cli:main"
+
+[tool.setuptools]
+packages = ["sql_dialect_converter"]
